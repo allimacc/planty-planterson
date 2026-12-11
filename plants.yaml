@@ -1,0 +1,21 @@
+# My plants
+# location: indoor or outdoor
+# water_every_days: how often it normally needs water
+# type: thirsty, normal, or drought_tolerant (optional, defaults to normal)
+
+- name: african violet
+  location: indoor
+  water_every_days: 10
+
+- name: zz plant
+  location: indoor
+  water_every_days: 28
+  type: drought_tolerant
+
+- name: pothos
+  location: indoor
+  water_every_days: 7
+
+- name: strawberry
+  location: outdoor
+  water_every_days: 8 #this is in the cooler temps  
