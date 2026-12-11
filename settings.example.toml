@@ -1,0 +1,4 @@
+# Copy this file to settings.local.toml and put in your own ZIP code.
+# settings.local.toml is ignored by git, so your ZIP code stays private.
+
+zip_code = "00000"
