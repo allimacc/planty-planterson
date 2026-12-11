@@ -1,0 +1,12 @@
+# Personal settings (your ZIP code) - never upload
+settings.local.toml
+
+# Python virtual environment
+.venv/
+
+# Python's compiled cache files
+__pycache__/
+*.pyc
+
+# macOS Finder clutter
+.DS_Store
