@@ -10,3 +10,6 @@ __pycache__/
 
 # macOS Finder clutter
 .DS_Store
+
+#Personal watering history
+watering_log.json
