@@ -7,6 +7,7 @@ FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 DAILY_FIELDS = [
     "temperature_2m_max",
     "temperature_2m_min",
+    "temperature_2m_mean",
     "precipitation_sum",
     "precipitation_probability_max",
     "relative_humidity_2m_mean",
@@ -35,6 +36,7 @@ def get_forecast(lat, lon, days=7):
             "date": date,
             "high_f": daily["temperature_2m_max"][i],
             "low_f": daily["temperature_2m_min"][i],
+            "avg_f": daily["temperature_2m_mean"][i],
             "rain_in": daily["precipitation_sum"][i],
             "rain_chance": daily["precipitation_probability_max"][i],
             "humidity": daily["relative_humidity_2m_mean"][i],
