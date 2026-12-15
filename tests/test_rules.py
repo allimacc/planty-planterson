@@ -30,3 +30,18 @@ def test_outdoor_rain_is_wet():
 
 def test_outdoor_fast_drying_is_dry():
     assert rate_weather(make_forecast(dryness_in=0.2), "outdoor") == "dry"
+
+def test_indoor_mild_weather_is_normal():
+    assert rate_weather(make_forecast(), "indoor") == "normal"
+
+
+def test_indoor_low_humidity_is_dry():
+    assert rate_weather(make_forecast(humidity=30), "indoor") == "dry"
+
+
+def test_indoor_heating_on_is_dry():
+    assert rate_weather(make_forecast(avg_f=50), "indoor") == "dry"
+
+
+def test_indoor_ignores_rain():
+    assert rate_weather(make_forecast(rain_in=1.0), "indoor") == "normal"
